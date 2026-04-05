@@ -35,7 +35,7 @@
     "drizzle-zod": "^0.5.1",
     "hono": "^4.3.3",
     "lucide-react": "^0.378.0",
-    "next": "14.2.3",
+    "next": "16.1.7",
     "next-themes": "^0.3.0",
     "react": "^18",
     "react-currency-input-field": "^3.8.0",
